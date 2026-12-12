@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmad — мой сайт</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Ahmad</div>
+    <nav class="nav">
+      <a href="#about">Обо мне</a>
+      <a href="#skills">Навыки</a>
+      <a href="#todo">Список дел</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <button id="themeBtn" class="theme-btn" title="Сменить тему">🌙</button>
+  </header>
+
+  <main>
+    <!-- Главный блок -->
+    <section class="hero">
+      <h1>Привет, я <span class="accent">Ahmad</span> 👋</h1>
+      <p id="typing" class="typing"></p>
+      <a href="#contact" class="btn">Связаться со мной</a>
+    </section>
+
+    <!-- Обо мне -->
+    <section id="about" class="section">
+      <h2>Обо мне</h2>
+      <p>
+        Я изучаю веб-разработку: HTML, CSS и JavaScript.
+        Это мой первый проект, загруженный на GitHub.
+        Здесь можно написать немного о себе: откуда вы, чем увлекаетесь и чего хотите добиться.
+      </p>
+    </section>
+
+    <!-- Навыки -->
+    <section id="skills" class="section">
+      <h2>Навыки</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="card-icon">📄</div>
+          <h3>HTML</h3>
+          <p>Структура веб-страниц</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🎨</div>
+          <h3>CSS</h3>
+          <p>Оформление и дизайн</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>JavaScript</h3>
+          <p>Интерактивность</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🐙</div>
+          <h3>Git / GitHub</h3>
+          <p>Хранение кода</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Список дел -->
+    <section id="todo" class="section">
+      <h2>Список дел</h2>
+      <form id="todoForm" class="todo-form">
+        <input id="todoInput" type="text" placeholder="Что нужно сделать?" autocomplete="off">
+        <button type="submit" class="btn">Добавить</button>
+      </form>
+      <ul id="todoList" class="todo-list"></ul>
+      <p id="todoCount" class="muted"></p>
+    </section>
+
+    <!-- Контакты -->
+    <section id="contact" class="section">
+      <h2>Контакты</h2>
+      <form id="contactForm" class="contact-form">
+        <input id="name" type="text" placeholder="Ваше имя">
+        <input id="email" type="email" placeholder="Ваш email">
+        <textarea id="message" rows="4" placeholder="Сообщение"></textarea>
+        <button type="submit" class="btn">Отправить</button>
+        <p id="formResult" class="form-result"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ahmad. Сделано с ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
