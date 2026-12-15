@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Всё о компьютере: история, устройство, комплектующие, типы компьютеров и тест знаний.">
+  <title>Мир компьютера — устройство, история и типы ПК</title>
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Шапка -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <img src="images/logo.svg" alt="Логотип" width="40" height="40">
+        <span>Мир<b>ПК</b></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#home" class="nav__link active">Главная</a>
+        <a href="#about" class="nav__link">Что такое ПК</a>
+        <a href="#parts" class="nav__link">Устройство</a>
+        <a href="#history" class="nav__link">История</a>
+        <a href="#types" class="nav__link">Виды</a>
+        <a href="#quiz" class="nav__link">Тест</a>
+        <a href="#contact" class="nav__link">Контакты</a>
+      </nav>
+      <div class="header__actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Сменить тему">🌙</button>
+        <button class="burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный экран -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <div class="hero__text reveal">
+          <span class="badge">Презентация</span>
+          <h1>Компьютер — <span class="gradient-text">главное изобретение</span> цифровой эпохи</h1>
+          <p>Узнайте, как устроен компьютер, из каких частей он состоит, как развивался за 80 лет и какие виды компьютеров существуют сегодня.</p>
+          <div class="hero__btns">
+            <a href="#parts" class="btn btn--primary">Начать презентацию</a>
+            <a href="#quiz" class="btn btn--ghost">Пройти тест</a>
+          </div>
+          <div class="stats">
+            <div class="stat"><b class="counter" data-target="80">0</b><span>лет истории</span></div>
+            <div class="stat"><b class="counter" data-target="2">0</b><span>млрд ПК в мире</span></div>
+            <div class="stat"><b class="counter" data-target="8">0</b><span>главных частей</span></div>
+          </div>
+        </div>
+        <div class="hero__img reveal">
+          <img src="images/pc.svg" alt="Иллюстрация персонального компьютера">
+        </div>
+      </div>
+    </section>
+
+    <!-- Что такое компьютер -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title reveal">Что такое компьютер?</h2>
+        <p class="section__subtitle reveal">Компьютер (от англ. <i>compute</i> — вычислять) — это электронное устройство, которое принимает, хранит, обрабатывает и выводит информацию по заданной программе.</p>
+        <div class="cards cards--4">
+          <article class="card reveal"><div class="card__icon">⌨️</div><h3>Ввод</h3><p>Клавиатура, мышь, микрофон и камера передают данные в компьютер.</p></article>
+          <article class="card reveal"><div class="card__icon">⚙️</div><h3>Обработка</h3><p>Процессор выполняет миллиарды операций в секунду.</p></article>
+          <article class="card reveal"><div class="card__icon">💾</div><h3>Хранение</h3><p>Оперативная память и накопители сохраняют программы и файлы.</p></article>
+          <article class="card reveal"><div class="card__icon">🖥️</div><h3>Вывод</h3><p>Монитор, принтер и колонки показывают результат работы.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Устройство -->
+    <section class="section section--alt" id="parts">
+      <div class="container">
+        <h2 class="section__title reveal">Устройство компьютера</h2>
+        <p class="section__subtitle reveal">Нажмите на комплектующую, чтобы узнать подробнее.</p>
+        <div class="parts">
+          <div class="parts__list" id="partsList"></div>
+          <div class="parts__info reveal" id="partInfo"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- История -->
+    <section class="section" id="history">
+      <div class="container">
+        <h2 class="section__title reveal">История развития</h2>
+        <p class="section__subtitle reveal">От ламповых гигантов до смартфона в кармане.</p>
+        <div class="timeline">
+          <div class="tl-item reveal"><span class="tl-year">1946</span><div class="tl-body"><h3>ENIAC</h3><p>Первый универсальный электронный компьютер. Весил 27 тонн и занимал целую комнату, использовал 17 468 электронных ламп.</p></div></div>
+          <div class="tl-item reveal"><span class="tl-year">1950-е</span><div class="tl-body"><h3>Транзисторы</h3><p>Второе поколение ЭВМ: транзисторы заменили лампы — компьютеры стали меньше, быстрее и надёжнее.</p></div></div>
+          <div class="tl-item reveal"><span class="tl-year">1971</span><div class="tl-body"><h3>Микропроцессор Intel 4004</h3><p>Весь процессор впервые поместился на одном кристалле — началась эра микрокомпьютеров.</p></div></div>
+          <div class="tl-item reveal"><span class="tl-year">1981</span><div class="tl-body"><h3>IBM PC</h3><p>Персональный компьютер IBM стал стандартом, на котором основаны современные ПК.</p></div></div>
+          <div class="tl-item reveal"><span class="tl-year">1990-е</span><div class="tl-body"><h3>Интернет и Windows</h3><p>Графический интерфейс и всемирная сеть сделали компьютер доступным каждому.</p></div></div>
+          <div class="tl-item reveal"><span class="tl-year">2007</span><div class="tl-body"><h3>Смартфоны</h3><p>Компьютер поместился в карман: мобильные устройства стали самыми массовыми.</p></div></div>
+          <div class="tl-item reveal"><span class="tl-year">Сегодня</span><div class="tl-body"><h3>ИИ и облака</h3><p>Искусственный интеллект, облачные вычисления и первые квантовые компьютеры.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Виды -->
+    <section class="section section--alt" id="types">
+      <div class="container">
+        <h2 class="section__title reveal">Виды компьютеров</h2>
+        <div class="tabs reveal">
+          <div class="tabs__btns" id="tabBtns">
+            <button class="tab-btn active" data-tab="desktop">Настольный</button>
+            <button class="tab-btn" data-tab="laptop">Ноутбук</button>
+            <button class="tab-btn" data-tab="tablet">Планшет</button>
+            <button class="tab-btn" data-tab="server">Сервер</button>
+            <button class="tab-btn" data-tab="super">Суперкомпьютер</button>
+          </div>
+          <div class="tabs__content" id="tabContent"></div>
+        </div>
+
+        <h3 class="table-title reveal">Сравнение</h3>
+        <div class="table-wrap reveal">
+          <table>
+            <thead><tr><th>Вид</th><th>Мобильность</th><th>Мощность</th><th>Применение</th></tr></thead>
+            <tbody>
+              <tr><td>Настольный ПК</td><td>Низкая</td><td>Высокая</td><td>Дом, офис, игры</td></tr>
+              <tr><td>Ноутбук</td><td>Высокая</td><td>Средняя/высокая</td><td>Учёба, работа</td></tr>
+              <tr><td>Планшет</td><td>Очень высокая</td><td>Средняя</td><td>Чтение, видео</td></tr>
+              <tr><td>Сервер</td><td>Нет</td><td>Очень высокая</td><td>Сайты, базы данных</td></tr>
+              <tr><td>Суперкомпьютер</td><td>Нет</td><td>Максимальная</td><td>Наука, прогноз погоды</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Тест -->
+    <section class="section" id="quiz">
+      <div class="container">
+        <h2 class="section__title reveal">Проверь себя</h2>
+        <p class="section__subtitle reveal">Короткий тест по материалам презентации.</p>
+        <div class="quiz reveal" id="quizBox"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section--alt" id="faq">
+      <div class="container container--narrow">
+        <h2 class="section__title reveal">Частые вопросы</h2>
+        <div class="faq">
+          <details class="reveal"><summary>Чем оперативная память отличается от SSD?</summary><p>ОЗУ — быстрая временная память, очищается при выключении. SSD хранит данные постоянно, даже без питания.</p></details>
+          <details class="reveal"><summary>Что важнее для игр — процессор или видеокарта?</summary><p>Для большинства игр важнее видеокарта, но слабый процессор может стать «узким местом».</p></details>
+          <details class="reveal"><summary>Что такое операционная система?</summary><p>Это главная программа (Windows, macOS, Linux), которая управляет устройствами и позволяет запускать другие программы.</p></details>
+          <details class="reveal"><summary>Сколько бит в байте?</summary><p>В одном байте 8 бит. 1 КБ = 1024 байта.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section" id="contact">
+      <div class="container contact">
+        <div class="contact__text reveal">
+          <h2 class="section__title section__title--left">Остались вопросы?</h2>
+          <p>Напишите нам — ответим в ближайшее время.</p>
+          <ul class="contact__list">
+            <li>📍 г. Душанбе</li>
+            <li>📞 +992 00 000 00 00</li>
+            <li>✉️ info@mirpk.tj</li>
+          </ul>
+        </div>
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__group"><label for="name">Имя</label><input id="name" type="text" placeholder="Ваше имя"><small></small></div>
+          <div class="form__group"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com"><small></small></div>
+          <div class="form__group"><label for="message">Сообщение</label><textarea id="message" rows="4" placeholder="Ваш вопрос"></textarea><small></small></div>
+          <button type="submit" class="btn btn--primary btn--full">Отправить</button>
+          <p class="form__success" id="formSuccess">✅ Спасибо! Сообщение отправлено.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo"><img src="images/logo.svg" alt="" width="32" height="32"><span>Мир<b>ПК</b></span></a>
+      <p>© <span id="year"></span> МирПК. Учебный проект.</p>
+      <a href="#home" class="footer__up">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
